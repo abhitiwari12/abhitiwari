@@ -2560,24 +2560,80 @@ body {
 
 
 /* Letter of recommendation */
-.recommendation-section{padding:88px 0 96px;background:#0b1931;color:#f7faff;position:relative;overflow:hidden}
-.recommendation-section:before{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(145,177,235,.13);border-radius:50%;right:-150px;top:-210px;box-shadow:0 0 0 45px rgba(145,177,235,.025),0 0 0 90px rgba(145,177,235,.02)}
-.recommendation-section .chapter-index{color:#a9bddf}
-.recommendation-section .chapter-index i{background:#526b91}
-.recommendation-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center;position:relative;z-index:1}
-.recommendation-heading h2{font-size:clamp(38px,5vw,64px);line-height:1.08;letter-spacing:-2px;margin:0 0 20px}
-.recommendation-heading h2 em{font-style:normal;color:#a9c5ff}
-.recommendation-heading p{max-width:390px;color:#b8c5d9;font-size:13px;line-height:1.9}
-.recommendation-card{background:#f5f7fb;color:#10213d;padding:30px 32px;border:1px solid #d5deec;box-shadow:10px 10px 0 #29436d}
-.recommendation-card-top,.recommendation-card-bottom{display:flex;justify-content:space-between;gap:12px;font:9px "DM Mono",monospace;letter-spacing:.08em;color:#60718b}
-.recommendation-mark{font:800 70px/.95 "Manrope",sans-serif;letter-spacing:-.1em;margin:35px 0 22px;color:#1a3155}
-.recommendation-mark span{color:#6d8dc4}
-.recommendation-card h3{font:700 23px "Manrope",sans-serif;margin:0 0 8px;letter-spacing:-.04em}
-.recommendation-card>p{font-size:12px;line-height:1.7;color:#63718a;margin:0}
+.recommendation-section{
+  min-height:calc(100svh - 76px);
+  padding:88px 0 96px;
+  background:#0d1712;
+  color:#f1f4e9;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+}
+.recommendation-section:before{
+  content:"";position:absolute;width:430px;height:430px;
+  border:1px solid rgba(201,243,106,.13);border-radius:50%;
+  right:-150px;top:-210px;
+  box-shadow:0 0 0 45px rgba(201,243,106,.025),0 0 0 90px rgba(201,243,106,.02)
+}
+.recommendation-section .chapter-index{color:#c9f36a}
+.recommendation-section .chapter-index i{background:rgba(201,243,106,.45)}
+.recommendation-layout{
+  display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;
+  align-items:center;position:relative;z-index:1
+}
+.recommendation-heading h2{
+  color:#f1f4e9;font:700 clamp(38px,5vw,64px)/1.08 var(--display);
+  letter-spacing:-2px;margin:0 0 20px
+}
+.recommendation-heading h2 em{font-style:normal;color:#c9f36a}
+.recommendation-heading p{
+  max-width:390px;color:#a1b09f;font:400 13px/1.9 var(--body)
+}
+.recommendation-card{
+  background:#edf0e5;color:#17241b;padding:30px 32px;
+  border:1px solid rgba(237,240,229,.75);
+  box-shadow:10px 10px 0 rgba(201,243,106,.14)
+}
+.recommendation-card-top,.recommendation-card-bottom{
+  display:flex;justify-content:space-between;gap:12px;
+  font:9px var(--mono);letter-spacing:.08em;color:#718173
+}
+.recommendation-mark{
+  font:800 70px/.95 var(--display);letter-spacing:-.1em;
+  margin:35px 0 22px;color:#17241b
+}
+.recommendation-mark span{color:#78914c}
+.recommendation-card h3{
+  color:#17241b;font:700 23px var(--display);margin:0 0 8px;letter-spacing:-.04em
+}
+.recommendation-card>p{font:400 12px/1.7 var(--body);color:#536253;margin:0}
 .recommendation-topics{display:flex;gap:7px;flex-wrap:wrap;margin:22px 0 25px}
-.recommendation-topics span{font:8px "DM Mono",monospace;letter-spacing:.05em;border:1px solid #d2dbea;padding:7px 9px;color:#52627c}
-.recommendation-actions{display:flex;gap:10px;flex-wrap:wrap;border-top:1px solid #dce3ee;padding-top:19px}
-.recommendation-actions a{display:inline-flex;align-items:center;gap:9px;padding:12px 14px;background:#10213d;color:white;font:9px "DM Mono",monospace;letter-spacing:.04em}
-.recommendation-actions a+ a{background:transparent;color:#10213d;border:1px solid #b8c5d9}
-.recommendation-card-bottom{border-top:1px solid #dce3ee;margin-top:25px;padding-top:14px;font-size:8px}
-@media(max-width:760px){.recommendation-section{padding:65px 0}.recommendation-layout{grid-template-columns:1fr;gap:28px}.recommendation-card{padding:23px 20px}.recommendation-heading h2{font-size:43px}.recommendation-card-bottom{font-size:7px}}
+.recommendation-topics span{
+  font:8px var(--mono);letter-spacing:.05em;border:1px solid #cbd3c2;
+  padding:7px 9px;color:#465642
+}
+.recommendation-actions{
+  display:flex;gap:10px;flex-wrap:wrap;
+  border-top:1px solid #cbd3c2;padding-top:19px
+}
+.recommendation-actions a{
+  display:inline-flex;align-items:center;gap:9px;padding:12px 14px;
+  background:#17241b;color:#f1f4e9;font:8px var(--mono);letter-spacing:.06em;
+  text-decoration:none;transition:transform .2s,background .2s
+}
+.recommendation-actions a:hover{transform:translateY(-2px);background:#34472d}
+.recommendation-actions a+a{background:transparent;color:#17241b;border:1px solid #aab5a3}
+.recommendation-actions a+a:hover{background:#dce4d3}
+.recommendation-card-bottom{
+  border-top:1px solid #cbd3c2;margin-top:25px;padding-top:14px;font-size:8px
+}
+/* This section is intentionally visible even if scroll-reveal observers fail. */
+.recommendation-section .reveal{opacity:1!important;transform:none!important}
+@media(max-width:760px){
+  .recommendation-section{min-height:0;padding:65px 0;display:block}
+  .recommendation-layout{grid-template-columns:1fr;gap:28px}
+  .recommendation-card{padding:23px 20px}
+  .recommendation-heading h2{font-size:43px}
+  .recommendation-card-bottom{font-size:7px}
+}
