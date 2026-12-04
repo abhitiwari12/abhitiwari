@@ -36,6 +36,7 @@ function App() {
  const [menuOpen,setMenuOpen]=useState(false);
  const [filter,setFilter]=useState("All");
  const [activeChapter,setActiveChapter]=useState("origin");
+ const [showAllCertifications,setShowAllCertifications]=useState(false);
  const [progress,setProgress]=useState(0);
  const filteredProjects=useMemo(()=>projects.filter(p=>filter==="All"||p.category===filter),[filter]);
  const primaryProjects=filter==="All"?filteredProjects.filter(p=>p.priority):filteredProjects;
@@ -206,14 +207,13 @@ function App() {
 
    <section className="certifications-section chapter-section" id="certifications"><div className="certifications-inner section-wrap">
     <div className="chapter-index reveal"><span>06</span><i/><span>LICENCES & CERTIFICATIONS</span></div>
-    <div className="certifications-heading reveal"><div><h2>Learning that<br/><em>keeps moving.</em></h2></div><p>Professional learning across agentic AI, large language models, software delivery, data, cybersecurity and business operations.</p></div>
+    <div className="certifications-heading reveal"><div><h2>Learning that<br/><em>keeps moving.</em></h2></div><p>Selected credentials across agentic AI, large language models, software delivery, data, cybersecurity and business operations.</p></div>
     <div className="certifications-summary reveal"><strong>{certifications.length}</strong><span>COURSES & CREDENTIALS</span><i/><span>LINKEDIN LEARNING · NPTEL · THE OPEN UNIVERSITY · EDUNET FOUNDATION</span></div>
-    <div className="certifications-grid">{certifications.map((item,i)=><article className="certification-card reveal" key={item[0]} style={{"--reveal-delay":(i%3)*55+"ms"}}>
-      <div className="certification-card-top"><span>{item[1]}</span><span>{item[2]}</span></div>
-      <div className="certification-icon"><Award size={17}/></div>
-      <h3>{item[0]}</h3>
-      <div className="certification-card-bottom"><span>{item[3]}</span>{item[4]&&<small>{item[4]}</small>}</div>
+    <div className="certifications-grid">{(showAllCertifications?certifications:certifications.slice(0,6)).map((item,i)=><article className="certification-card reveal" key={item[0]} style={{"--reveal-delay":(i%3)*55+"ms"}}>
+      <div className="certificate-preview"><div className="certificate-preview-top"><span>{item[1]}</span><span>VERIFIED LEARNING</span></div><div className="certificate-preview-emblem"><Award size={26}/></div><span className="certificate-preview-label">CERTIFICATE OF COMPLETION</span><strong>{item[0]}</strong><i/><small>ISSUED {item[2].toUpperCase()}</small></div>
+      <div className="certification-card-info"><div className="certification-card-top"><span>{item[1]}</span><span>{item[2]}</span></div><h3>{item[0]}</h3><div className="certification-card-bottom"><span>{item[3]}</span>{item[4]&&<small>{item[4]}</small>}</div></div>
     </article>)}</div>
+    <div className="certifications-more-wrap"><button className="certifications-more" type="button" onClick={()=>setShowAllCertifications(v=>!v)}>{showAllCertifications?"SHOW LESS":"SHOW MORE CERTIFICATIONS"} <span>{showAllCertifications?"−":"+"}</span></button><small>{showAllCertifications?"Showing all "+certifications.length+" credentials":"Showing 6 of "+certifications.length+" credentials"}</small></div>
    </div></section>
 
    <section className="sidequest-section"><div className="sidequest-inner section-wrap"><div className="sidequest-copy reveal"><div className="chapter-index"><span>A SIDE PROJECT</span><i/><span>MADE FOR FUN</span></div><h2>A little game<br/>I made: <em>GEORUSH.</em></h2><p>GEORUSH is a geography guessing game I built for fun. It brings together maps, quick decisions and a bit of friendly competition. Give it a try.</p><a className="sidequest-button" href="/games/georush/index.html" target="_blank" rel="noreferrer">ENTER GEORUSH <ArrowUpRight size={15}/></a></div><div className="georush-art reveal"><div className="geo-grid"/><div className="geo-top"><span>ABHI'S GAME CORNER</span><span>V1.3 / PLAYABLE</span></div><div className="geo-routes"><i/><i/><i/></div><div className="geo-pin geo-pin-a"/><div className="geo-pin geo-pin-b"/><div className="geo-title">GEO<br/><em>RUSH</em></div><div className="geo-bottom"><span>INDIA / WORLD / MIXED</span><Gamepad2 size={19}/></div></div></div></section>
