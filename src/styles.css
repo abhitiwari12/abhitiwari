@@ -2605,3 +2605,32 @@ body {
 .certifications-more-wrap>small{color:#82927f;font:7px var(--mono);letter-spacing:.8px}
 @media(max-width:900px){.certifications-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.certifications-grid{grid-template-columns:1fr}.certificate-preview{height:180px}.certification-card-info{padding:12px 14px 14px}}
+
+/* Blue theme: align certifications with the portfolio's navy identity */
+.certifications-section{background:#071329;color:#eef4ff}
+.certifications-section:before{border-color:rgba(86,145,255,.16);box-shadow:0 0 0 55px rgba(86,145,255,.035),0 0 0 110px rgba(86,145,255,.02)}
+.certifications-heading h2{color:#f1f6ff}
+.certifications-heading h2 em{color:#6da5ff}
+.certifications-heading>p{color:#a8b9d4}
+.certifications-summary{border-color:rgba(176,202,242,.17);color:#9aacc8}
+.certifications-summary strong{color:#76aaff}
+.certifications-summary i{background:rgba(176,202,242,.24)}
+.certification-card{background:#0c1c36;border-color:rgba(143,179,235,.18)}
+.certification-card:hover{border-color:rgba(104,160,255,.6);background:#102443}
+.certification-card-top{color:#9aacc8}
+.certification-icon{border-color:rgba(109,165,255,.35);color:#82b2ff;background:rgba(109,165,255,.09)}
+.certification-card h3{color:#eef4ff}
+.certification-card-bottom{border-color:rgba(176,202,242,.15)}
+.certification-card-bottom span{color:#82b2ff}
+.certification-card-bottom small{color:#9aacc8}
+.certificate-preview{background:linear-gradient(135deg,#f5f8ff,#dce8fb);color:#102344;border-color:rgba(255,255,255,.8);box-shadow:inset 0 0 0 5px rgba(16,35,68,.045)}
+.certificate-preview:before,.certificate-preview:after{border-color:rgba(44,91,157,.16)}
+.certificate-preview-top{color:#526f99}
+.certificate-preview-emblem{border-color:#9ab6df;color:#356db7}
+.certificate-preview-label{color:#58739b}
+.certificate-preview strong{color:#102344}
+.certificate-preview>i{background:#8ca9d3}
+.certificate-preview>small{color:#58739b}
+.certifications-more{border-color:rgba(109,165,255,.55);color:#82b2ff}
+.certifications-more:hover{background:#6da5ff;color:#071329}
+.certifications-more-wrap>small{color:#9aacc8}
