@@ -20,7 +20,7 @@ const projects = [
 ];
 
 const experiences = [
- {date:"JAN — JUN 2027",role:"Incoming Business Analyst Intern",company:"Satva Technolabs Pvt. Ltd.",place:"Ahmedabad, Gujarat",text:"Selected through campus placement for a six-month Business Analyst internship. The role begins in January 2027 and will provide an opportunity to build practical experience in business analysis within a technology company.",tags:["Business Analysis","Technology","Campus Placement"]},
+ {date:"JAN 2027 — PRESENT",role:"Business Analyst Intern",company:"Satva Technolabs Pvt. Ltd.",place:"Ahmedabad, Gujarat",text:"Working as a Business Analyst Intern at Satva Technolabs, contributing to business analysis activities and collaborating within a technology-focused team.",tags:["Business Analysis","Technology","Requirements Analysis"]},
  {date:"MAY — JUL 2026",role:"AI / ML Intern",company:"Microweb Solutions",place:"Ahmedabad",text:"Worked on practical machine-learning workflows using Python and Scikit-learn — from data preprocessing and exploratory analysis to feature engineering and model evaluation.",tags:["Python","Scikit-learn","Data Analysis"]},
  {date:"JUN — JUL 2024",role:"Social Media Intern",company:"Karma Foundation",place:"Ahmedabad",text:"Managed content across LinkedIn, Instagram and Facebook, and worked on improving audience engagement through data-informed content strategies.",tags:["Content","Social Media","Engagement"]}
 ];
