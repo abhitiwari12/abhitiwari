@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import {
   ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Download,
   MapPin, Menu, X, GraduationCap, Trophy, ShieldCheck, Sparkles,
-  Gamepad2, Flag, Cpu, Zap, Code2
+  Gamepad2, Flag, Cpu, Zap, Code2, MessageCircle
 } from "lucide-react";
 import "./styles.css";
 
@@ -211,6 +211,7 @@ function App() {
    <section className="horizon-section" id="horizon"><div className="horizon-stars" aria-hidden="true"/><div className="horizon-content section-wrap"><div className="chapter-index chapter-index-light reveal"><span>07</span><i/><span>GET IN TOUCH</span></div><div className="horizon-orbit reveal"><div className="horizon-core">NEXT<br/><span>CHAPTER</span></div><i className="horizon-orbit-one"/><i className="horizon-orbit-two"/><i className="horizon-orbit-three"/><span className="horizon-spark">✳</span></div><div className="horizon-copy reveal"><span className="horizon-overline">THANKS FOR MAKING IT THIS FAR</span><h2>Have something<br/>in <em>mind?</em></h2><p>I'm always happy to meet people, hear about interesting projects and explore opportunities where I can learn and contribute.</p><a href="mailto:tiwariabhi1211@gmail.com" className="horizon-contact"><Mail size={16}/> GET IN TOUCH <ArrowUpRight size={16}/></a></div></div>
     <footer className="journey-footer section-wrap"><a className="footer-logo" href="#top">AT<span>_</span></a><div className="footer-socials"><a href="https://github.com/abhitiwari12" target="_blank" rel="noreferrer"><Github size={15}/> GITHUB</a><a href="https://www.linkedin.com/in/abhi-tiwari-18715727b/" target="_blank" rel="noreferrer"><Linkedin size={15}/> LINKEDIN</a><a href="/Abhi-Tiwari-CV.pdf" target="_blank" rel="noreferrer"><Download size={15}/> RÉSUMÉ</a></div><span className="footer-credit">© {new Date().getFullYear()} ABHI TIWARI </span><a className="back-top" href="#top">BACK TO TOP ↑</a></footer>
    </section>
+   <a className="whatsapp-float" href="https://wa.me/919824618484?text=Hi%20Abhi%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noreferrer" aria-label="Chat with Abhi on WhatsApp"><MessageCircle size={21}/><span>LET’S CHAT</span></a>
   </main>
  </div>;
 }
