@@ -73,7 +73,7 @@ function App() {
       <p className="hero-greeting">Hi, I'm Abhi Tiwari.</p>
       <h1>AI & ML developer.<br/><em>Software builder.</em></h1>
       <p className="hero-lede">I'm a Computer Science student at Karnavati University focused on AI & Machine Learning and software engineering. I enjoy building practical tools with Python, computer vision, data and modern web technologies.</p>
-      <div className="hero-role-strip"><span>AI & MACHINE LEARNING</span><i/><span>SOFTWARE DEVELOPMENT</span><i/><span>NCC C CERTIFICATE</span></div>
+      <div className="hero-role-strip"><span>AI & MACHINE LEARNING</span><i/><span>SOFTWARE DEVELOPMENT</span><i/><span>NCC B CERTIFICATE</span></div>
       <div className="hero-buttons"><a className="journey-primary" href="#work">EXPLORE PROJECTS <ArrowDown size={15}/></a><a className="journey-secondary" href="/Abhi-Tiwari-CV.pdf" target="_blank" rel="noreferrer"><Download size={15}/> DOWNLOAD CV</a><a className="journey-tertiary" href="https://www.linkedin.com/in/abhi-tiwari-18715727b/" target="_blank" rel="noreferrer"><Linkedin size={15}/> LINKEDIN</a></div>
     </div>
     <div className="hero-scene">
@@ -109,9 +109,9 @@ function App() {
           <img className="ncc-emblem" src="https://images.seeklogo.com/logo-png/37/1/national-cadet-corps-logo-png_seeklogo-371256.png" alt="National Cadet Corps emblem" loading="lazy"/>
           <span className="formation-card-kicker">NATIONAL CADET CORPS</span>
         </div>
-        <h3>NCC <em>C Certificate.</em></h3>
+        <h3>NCC <em>B Certificate.</em></h3>
         <p>Being an NCC cadet has taught me discipline, teamwork and responsibility. I've also attended two CATC camps.</p>
-        <div className="formation-card-tags"><span>C CERTIFICATE</span><span>02 CATC CAMPS</span></div>
+        <div className="formation-card-tags"><span>B CERTIFICATE</span><span>02 CATC CAMPS</span></div>
       </article>
       <article className="formation-card leadership-compact-card reveal">
         <div className="formation-card-head">
