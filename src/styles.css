@@ -2566,3 +2566,32 @@ body {
 .whatsapp-float:hover{transform:translateY(-4px);background:#35e477;box-shadow:0 12px 32px rgba(37,211,102,.28)}
 .whatsapp-float svg{flex:none}
 @media(max-width:600px){.whatsapp-float{right:16px;bottom:16px;padding:13px 15px}.whatsapp-float span{display:none}.whatsapp-float svg{width:23px;height:23px}}
+
+
+/* Kohli inspiration — minimal editorial / winning mentality */
+.inspiration-chapter { gap:8%; }
+.inspiration-visual { background:linear-gradient(145deg,#202522,#080d0b 78%); border-color:rgba(235,241,224,.16); box-shadow:14px 14px 0 rgba(201,243,106,.035); }
+.inspiration-visual:before { border-color:rgba(235,241,224,.2); }
+.inspiration-halo { border-color:rgba(235,241,224,.2); box-shadow:0 0 0 28px rgba(235,241,224,.025),0 0 0 60px rgba(235,241,224,.015); }
+.inspiration-18 { color:rgba(235,241,224,.14); }
+.inspiration-visual img { filter:grayscale(1) contrast(1.08) brightness(.88) drop-shadow(0 6px 18px rgba(0,0,0,.5)); }
+.inspiration-visual:hover img { filter:grayscale(1) contrast(1.08) brightness(1) drop-shadow(0 6px 18px rgba(0,0,0,.5)); }
+.inspiration-tag { bottom:18px; left:20px; letter-spacing:1.5px; }
+.inspiration-image-note { position:absolute; z-index:3; top:22px; left:20px; color:rgba(235,241,224,.58); font:7px var(--mono); letter-spacing:1.8px; writing-mode:vertical-rl; }
+.inspiration-text .chapter-index { margin-bottom:20px; }
+.inspiration-overline { display:block; margin-bottom:13px; color:#9aaa91; font:8px var(--mono); letter-spacing:1.6px; }
+.inspiration-text h2 { font-size:clamp(52px,6.1vw,78px); letter-spacing:-4.5px; }
+.inspiration-text>p { max-width:520px; margin:22px 0 25px; font-size:12px; line-height:1.95; }
+.inspiration-values { gap:22px; padding:17px 0 0; color:#c1cbb9; }
+.inspiration-values span { display:flex; align-items:center; gap:8px; }
+.inspiration-values b { color:var(--acid); font-weight:400; }
+.inspiration-signoff { display:flex; flex-direction:column; gap:7px; margin-top:23px; }
+.inspiration-signoff span { color:#82957f; font:7px var(--mono); letter-spacing:1.5px; }
+.inspiration-signoff strong { color:#e8eee1; font:500 16px var(--display); letter-spacing:-.2px; }
+@media (max-width:760px) {
+ .inspiration-chapter { grid-template-columns:1fr; gap:42px; padding-top:76px; padding-bottom:76px; }
+ .inspiration-visual { height:min(112vw,430px); max-height:430px; }
+ .inspiration-text h2 { font-size:clamp(48px,12vw,68px); letter-spacing:-3px; }
+ .inspiration-text>p { font-size:12px; }
+ .inspiration-values { gap:13px 18px; }
+}
